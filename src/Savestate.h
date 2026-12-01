@@ -73,6 +73,7 @@ public:
         VarArray(var, sizeof(*var));
     }
 
+    void VarBool(bool* var);
     void Bool32(bool* var);
 
     void VarArray(void* data, u32 len);
