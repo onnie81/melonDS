@@ -388,10 +388,10 @@ void Compiler::T_Comp_BCOND()
 
     FixupBranch skipFailed = B();
     SetJumpTarget(skipExecute);
-    Comp_AddCycles_C(true);
 
     Comp_BranchSpecialBehaviour(false);
 
+    Comp_AddCycles_C(true);
     SetJumpTarget(skipFailed);
 }
 
